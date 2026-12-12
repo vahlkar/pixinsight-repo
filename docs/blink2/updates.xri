@@ -2,7 +2,7 @@
 <xri version="1.0">
    <description>
       <p>
-        <b>The Blink2 process is decommissioned.</b> Distribution of the
+         <b>The Blink2 process is decommissioned.</b> Distribution of the
         Blink2 module has been discontinued following the release of a new
         official Blink process, completely redesigned and integrated in
         PixInsight 1.9.6 Lockhart build 1723 (
@@ -19,3 +19,4 @@
     </p>
    </description>
 </xri>
+<Signature developerId="Vahlkar" timestamp="2026-12-12T15:09:25.314Z" encoding="Base64">7Stp2m1QGygO69MjRfpyGumYPccUsVtz0M8Fh+MaqKSa9hN3GCHWgu1RAbm5qkxJF5qCTKB9Qdexrm22U9QRBQ==</Signature>
