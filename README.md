@@ -6,9 +6,17 @@
 > [PixInsight 1.9.6 Lockhart build 1723](https://pixinsight.net/dev/index.php?articles/pixinsight-1-9-6-build-1723-released.35/).
 > Please update PixInsight to version 1.9.6 build 1723 or later and use the
 > official Blink process. The Blink2 update packages are no longer distributed
-> from this repository.
+> from this repository, and the package archives have been removed from this
+> server.
 
-Products released in this repository are based on software from the PixInsight
+Blink2 was an unofficial community project: a second Blink process with
+minor UI improvements (select all images, select none, invert selection,
+select checked images), based on the official Blink process. This
+repository is a community project: it is not affiliated with, and not
+endorsed or supported by, Pleiades Astrophoto S.L. or the PixInsight
+Development Team.
+
+Products released in this repository were based on software from the PixInsight
 project, developed by Pleiades Astrophoto and its contributors
 [https://pixinsight.com/](https://pixinsight.com/).
 Such portions of the products are subject to the [PixInsight Class Library
