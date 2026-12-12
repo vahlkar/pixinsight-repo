@@ -16,7 +16,7 @@ repository is a community project: it is not affiliated with, and not
 endorsed or supported by, Pleiades Astrophoto S.L. or the PixInsight
 Development Team.
 
-Products released in this repository were based on software from the PixInsight
+Products released in this repository are based on software from the PixInsight
 project, developed by Pleiades Astrophoto and its contributors
 [https://pixinsight.com/](https://pixinsight.com/).
 Such portions of the products are subject to the [PixInsight Class Library
